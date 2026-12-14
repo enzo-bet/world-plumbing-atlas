@@ -1,0 +1,19 @@
+{
+  "name": "World Plumbing Atlas",
+  "short_name": "Plumbing Atlas",
+  "description": "A free guide to plumbing: fixtures, toilets, pipes, valves and pumps, plus step-by-step guides to fix a dripping tap, unclog a drain, stop a running toilet and more.",
+  "id": "/",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#0e0d16",
+  "theme_color": "#0e0d16",
+  "categories": ["education", "books", "reference"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
